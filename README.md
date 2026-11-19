@@ -1,6 +1,6 @@
 # 🎮 Tic Tac Toe
 
-Um jogo da velha desenvolvido com **React**, com interface moderna, tema escuro e elementos em neon.
+Um jogo da velha para 2 jogadores desenvolvido com **React**, com interface moderna, tema escuro e elementos em neon.
 
 <kbd>[▶️ Acessar o jogo](https://jogo-da-vellha-mah.vercel.app)</kbd>
 
