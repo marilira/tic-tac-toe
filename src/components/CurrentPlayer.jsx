@@ -1,3 +1,9 @@
+/*
+ * Componente que mostra de quem é a vez.
+ *
+ * Recebe o jogador atual pela propriedade player e exibe seu símbolo
+ * com a cor correspondente.
+ */
 export default function CurrentPlayer(props) {
     return (
         <div className={`text-center ${props.player === "O" ? "rotate-180 md:rotate-0" : ""}`}>

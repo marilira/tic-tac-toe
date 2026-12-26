@@ -1,3 +1,11 @@
+/*
+ * Componente principal do jogo da velha.
+ *
+ * Mantém o estado do tabuleiro, do jogador atual, do vencedor e do empate.
+ * Processa os cliques nas casas, impede jogadas inválidas, verifica vitória
+ * em linhas, colunas e diagonais e permite reiniciar a partida.
+ */
+
 /* eslint-disable no-useless-assignment */
 import Board from "./components/Board";
 import CurrentPlayer from "./components/CurrentPlayer";

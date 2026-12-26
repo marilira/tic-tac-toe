@@ -1,3 +1,9 @@
+/*
+ * Componente que apresenta o resultado da partida.
+ *
+ * Informa se houve empate ou vitória e mostra uma mensagem correspondente.
+ * Recebe o vencedor e o estado de empate pelas propriedades.
+ */
 export default function GameStatus(props) {
     return (
         <div className="text-center space-y-3">

@@ -1,3 +1,9 @@
+/*
+ * Botão para iniciar uma nova partida.
+ *
+ * Chama a função onRestart quando pressionado e adapta suas cores de acordo
+ * com o vencedor ou com o resultado de empate.
+ */
 export default function RestartButton(props) {
     return (
         <button

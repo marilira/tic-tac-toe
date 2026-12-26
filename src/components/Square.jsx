@@ -1,3 +1,9 @@
+/*
+ * Componente de uma casa do tabuleiro.
+ *
+ * Exibe o valor da casa, X ou O, e chama a função onClick ao ser pressionado.
+ * Define as bordas de acordo com a posição da casa e aplica a cor do jogador.
+ */
 export default function Square(props) {
     let border = ""
 
