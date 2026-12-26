@@ -11,6 +11,7 @@ function App() {
   const [currentPlayer, setCurrentPlayer] = useState("X");
   const [isDraw, setIsDraw] = useState(false);
 
+  /* verificações se ganhou */
   function checkLines(board) {
     for (let i = 0; i < 3; i++) {
       let equal = true;
@@ -27,7 +28,6 @@ function App() {
     }
     return false;
   }
-
   function checkColumns(board) {
     for (let i = 0; i < 3; i++) {
       let equal = true;
@@ -44,7 +44,6 @@ function App() {
     }
     return false;
   }
-
   function checkMain(board) {
     let first = board[0];
     if (first === null)
@@ -78,11 +77,13 @@ function App() {
   function handleSquareClick(index) {
     if (winner || isDraw)
       return;
+    // caso a casa já tenha sido preenchida
     if (board[index] !== null) {
       window.alert("Tente outra casa");
       return;
     }
 
+    // atualiza tabuleiro com a jogada feita
     const newBoard = board.map((value, i) => {
       if (i === index)
         return currentPlayer;
@@ -95,10 +96,12 @@ function App() {
       setWinner(result);
       return;
     }
+    // se o tabuleiro estiver cheio, mas ninguém ganhou
     if (newBoard.every(e => e === "X" || e === "O")) {
       setIsDraw(true);
       return;
     }
+    // trocando de jogador depois de cada jogada
     setCurrentPlayer(currentPlayer === "X" ? "O" : "X")
   }
 
